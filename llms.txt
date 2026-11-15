@@ -1,6 +1,6 @@
 # KI-Begriffe für Entscheider, contraco
 
-> 25 KI-Begriffe aus Vorstandsvorlagen und Anbietergesprächen in Klartext erklärt, jeweils mit einem Beispiel aus dem Geschäftsalltag. Von contraco.
+> 31 KI-Begriffe aus Vorstandsvorlagen und Anbietergesprächen in Klartext erklärt, jeweils mit einem Beispiel aus dem Geschäftsalltag. Von contraco.
 
 ki.contraco.de ist das Glossar von contraco für Entscheider, die KI-Angebote prüfen, Budgets freigeben und Verantwortung zuweisen.
 
@@ -10,6 +10,7 @@ ki.contraco.de ist das Glossar von contraco für Entscheider, die KI-Angebote pr
 - Arbeiten mit KI, von Prompt und Copilot bis RAG
 - Qualität und Risiko, von Halluzination bis Schatten-KI
 - Agenten, Agentic Commerce und Agentenregister
+- Wenn der Agent bezahlt, von Mandat und Einmalkarte bis Rückbelastung
 - Steuerung und Kosten, von Inferenz bis KI-Verordnung
 
 ## Über contraco
